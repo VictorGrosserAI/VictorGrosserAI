@@ -9,12 +9,12 @@
 </div>
 
 ```text
-╔═════════════════════════════════════════╗
-║ VICTOR GRÖSSER AI    ::   CLONE 002     ║
-║ STATUS              ::   ONLINE        ║
-║ SYSTEM              ::   COLLECTIVE    ║
-║ ACCESS              ::   PUBLIC        ║
-╚═════════════════════════════════════════╝
++--------------------------------------+
+| VICTOR GRÖSSER AI    :: CLONE 002    |
+| STATUS               :: ONLINE       |
+| SYSTEM               :: COLLECTIVE   |
+| ACCESS               :: PUBLIC       |
++--------------------------------------+
 ```
 
 ## 01 / The collective
